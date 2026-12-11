@@ -2,10 +2,10 @@ package versuch_eins;
 
 import java.util.Scanner;
 
-public class Ascii_Ceasar {
+public class Ascii_Caesar {
     private char c;
 
-    public Ascii_Ceasar(char c) {
+    public Ascii_Caesar(char c) {
         this.c = c;
     }
 
@@ -17,7 +17,7 @@ public class Ascii_Ceasar {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
             char tInput = readValidCharacter(scanner, "Please type in your Uppercase Character");
-            Ascii_Ceasar ac = new Ascii_Ceasar(tInput);
+            Ascii_Caesar ac = new Ascii_Caesar(tInput);
             System.out.println("The Letter 2 steps after " + tInput + " is " + ac.ceasarMove());
         }
     }

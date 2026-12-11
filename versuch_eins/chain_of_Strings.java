@@ -2,13 +2,13 @@ package versuch_eins;
 
 import java.util.Scanner;
 
-public class chain_of_chars {
+public class chain_of_Strings {
 
     private String s1;
     private String s2;
     private String s3;
 
-    public chain_of_chars(String s1, String s2) {
+    public chain_of_Strings(String s1, String s2) {
         this.s1 = s1;
         this.s2 = s2;
     }
@@ -22,7 +22,7 @@ public class chain_of_chars {
             String firstWord = readValidString(scanner, "Type in your first Word:");
             String secondWord = readValidString(scanner, "Type in your second Word:");
 
-            chain_of_chars coc = new chain_of_chars(firstWord, secondWord);
+            chain_of_Strings coc = new chain_of_Strings(firstWord, secondWord);
             coc.concat();
             System.out.println(coc.s3);
         }

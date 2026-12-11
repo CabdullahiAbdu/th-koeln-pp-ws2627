@@ -10,7 +10,7 @@ public class Flags_Calculator {
     }
 
     public int calculatePos() {
-        int b = (flags >> k) & 1;
+        int b = (flags >> k) & 1; //signed shfit >>>  unsigneted shift >>
         return b;
     }
 

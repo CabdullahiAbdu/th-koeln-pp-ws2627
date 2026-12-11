@@ -7,8 +7,7 @@ public class Pseudo_Rand_numbers {
     private final int a;
     private final int b;
     private final int m;
-    private Random rg = new Random();
-    private int z = rg.nextInt(100);
+    private int z = 32;
 
     public Pseudo_Rand_numbers(int a, int b, int m) {
         this.a = a;
@@ -18,7 +17,7 @@ public class Pseudo_Rand_numbers {
 
     public void calculateRandomNummber() {
         // m + 2 runs so you can see when the sequence starts repeating
-        for (int i = 0; i <= this.m + 1; i++) {
+        for (int i = 0; i <= 11; i++) {
             int zf = Math.floorMod(((long) this.a * this.z) + this.b, this.m);
             this.z = zf;
             System.out.println(zf);
