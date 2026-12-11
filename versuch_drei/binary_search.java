@@ -9,22 +9,6 @@ public class binary_search {
 
     }
 
-    public int bsearch(String[] lookup, String keyWord) {
-        int li = 0;
-        int re = lookup.length - 1;
-        while (li <= re) {
-            int mi = (li + re) / 2;
-            if (lookup[mi].compareToIgnoreCase(keyWord) == 0) {
-                return mi;
-            } else if (lookup[mi].compareToIgnoreCase(keyWord) < 0) {
-                li = mi + 1;
-            } else {
-                re = mi - 1;
-            }
-        }
-        return -1;
-    }
-
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
 
@@ -34,8 +18,6 @@ public class binary_search {
                 lookup[i] = readValidString(scanner, "Please type one Word");
             }
             Arrays.sort(lookup, String.CASE_INSENSITIVE_ORDER);
-            binary_search bs = new binary_search();
-
             while (true) {
                 String keyword = readValidString(scanner, "Which Word do you want to find?");
                 int li = 0;
